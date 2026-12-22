@@ -5,3 +5,6 @@ local.properties
 *.iml
 *.jks
 *.keystore
+
+# Local catalog for personal APK builds
+/app/src/main/assets/initial-catalog.json
